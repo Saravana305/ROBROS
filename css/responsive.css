@@ -1,0 +1,147 @@
+/* =========================================
+   ROBROS INDUSTRIES — Responsive
+   Pure White & Blue (#0074D3) with Grain
+   ========================================= */
+
+@media (max-width: 1023px) {
+  .nav {
+    display: none;
+  }
+
+  .hdr-end .btn {
+    display: none;
+  }
+
+  .burger {
+    display: block;
+  }
+
+  .cols,
+  .cols--rev {
+    grid-template-columns: 1fr;
+  }
+
+  .cat {
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  }
+
+  .ftr-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .hero__ar {
+    width: 36px;
+    height: 36px;
+  }
+
+  .hero__ar svg {
+    width: 14px;
+    height: 14px;
+  }
+}
+
+@media (max-width: 767px) {
+  .strip__l {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .strip span {
+    order: -1;
+    margin-bottom: var(--space-2);
+  }
+
+  .hdr .wrap {
+    padding: var(--space-3) var(--space-4);
+    flex-wrap: wrap;
+  }
+
+  .logo img {
+    width: 120px;
+  }
+
+  .logo span b {
+    font-size: var(--text-lg);
+  }
+
+  .ttl {
+    font-size: var(--text-2xl);
+  }
+
+  .ttl-sm {
+    font-size: var(--text-xl);
+  }
+
+  .facts li {
+    min-width: 120px;
+  }
+
+  .facts li b {
+    font-size: var(--text-2xl);
+  }
+
+  .reasons--2 {
+    grid-template-columns: 1fr;
+  }
+
+  .reach {
+    grid-template-columns: 1fr;
+  }
+
+  .ftr-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ftr-btm {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .soc {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .strip {
+    font-size: var(--text-xs);
+    padding: var(--space-1) 0;
+  }
+
+  .strip__l a {
+    font-size: var(--text-xs);
+  }
+
+  .hero__ar {
+    width: 32px;
+    height: 32px;
+  }
+
+  .btn {
+    padding: var(--space-2) var(--space-4);
+    font-size: var(--text-xs);
+    width: 100%;
+  }
+
+  .product-image {
+    height: 160px;
+  }
+
+  .cat {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (min-width: 1024px) {
+  .nav a:hover::after,
+  .nav .nav__auth:hover::after {
+    content: '';
+    position: absolute;
+    bottom: -6px;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background-color: var(--color-accent);
+    border-radius: 2px;
+  }
+}

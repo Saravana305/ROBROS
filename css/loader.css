@@ -1,0 +1,311 @@
+/* =========================================
+   ROBROS INDUSTRIES — Loading Screen
+   Pure White & Blue (#0074D3) with Grain
+   Liquid wordmark preloader
+   ========================================= */
+
+html.is-loading,
+html.is-loading body {
+  overflow: hidden;
+}
+
+#loading-screen.loader {
+  --loader-word-mask: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201200%20300'%3E%3Cpath%20fill='%23fff'%20d='M109.5%2053.9%20L40%2053.9%20L40%20244.5%20L86%20244.5%20L86%20178.3%20L100.2%20178.3%20L141.1%20244.5%20L195%20244.5%20L145.4%20172.6%20Q147.9%20171.5%20150.3%20170.4%20L150.3%20170.4%20Q166.7%20162.5%20175.1%20148.5%20Q183.5%20134.5%20183.5%20116.2%20L183.5%20116.2%20Q183.5%2097.7%20175.1%2083.7%20Q166.7%2069.6%20150.3%2061.8%20Q134%2053.9%20109.5%2053.9%20L109.5%2053.9%20Z%20M106.2%20142.6%20L86%20142.6%20L86%2092.8%20L106.2%2092.8%20Q115.4%2092.8%20122.1%2095.8%20Q128.8%2098.8%20132.3%20104.4%20Q135.9%20110%20135.9%20117.9%20Q135.9%20125.8%20132.3%20131.3%20Q128.8%20136.9%20122.1%20139.8%20Q115.4%20142.6%20106.2%20142.6%20L106.2%20142.6%20Z%20M254.1%20149.2%20L254.1%20149.2%20Q254.1%20132.3%20260.8%20119.4%20Q267.4%20106.4%20279.6%2099.1%20Q291.7%2091.7%20308%2091.7%20L308%2091.7%20Q324.6%2091.7%20336.6%2099.1%20Q348.6%20106.4%20355.1%20119.4%20Q361.7%20132.3%20361.7%20149.2%20L361.7%20149.2%20Q361.7%20166.1%20355%20179%20Q348.3%20191.9%20336.2%20199.3%20Q324.1%20206.7%20308%20206.7%20L308%20206.7%20Q291.7%20206.7%20279.6%20199.3%20Q267.4%20191.9%20260.8%20179%20Q254.1%20166.1%20254.1%20149.2%20Z%20M205.3%20149.2%20L205.3%20149.2%20Q205.3%20171.2%20212.8%20189.8%20Q220.3%20208.3%20234.1%20221.9%20Q247.8%20235.5%20266.6%20243%20Q285.4%20250.5%20308%20250.5%20L308%20250.5%20Q330.4%20250.5%20349.1%20243%20Q367.9%20235.5%20381.7%20221.9%20Q395.4%20208.3%20402.9%20189.8%20Q410.4%20171.2%20410.4%20149.2%20L410.4%20149.2%20Q410.4%20127.1%20402.8%20108.9%20Q395.2%2090.6%20381.3%2077.3%20Q367.4%2063.9%20348.7%2056.7%20Q330.1%2049.5%20308%2049.5%20L308%2049.5%20Q286.2%2049.5%20267.4%2056.7%20Q248.6%2063.9%20234.7%2077.3%20Q220.9%2090.6%20213.1%20108.9%20Q205.3%20127.1%20205.3%20149.2%20Z%20M549.9%20142.1%20L549.9%20142.1%20Q561.6%20136.7%20568.9%20127.9%20L568.9%20127.9%20Q577.7%20117.3%20577.7%20102.3%20L577.7%20102.3%20Q577.7%2086%20568.8%2075.2%20Q560%2064.5%20544.8%2059.2%20Q529.7%2053.9%20509.8%2053.9%20L509.8%2053.9%20L439.8%2053.9%20L439.8%20244.5%20L514.5%20244.5%20Q537.1%20244.5%20553.7%20238.9%20Q570.3%20233.3%20579.4%20221.6%20Q588.6%20209.9%20588.6%20190.9%20L588.6%20190.9%20Q588.6%20176.4%20582.2%20166.2%20Q575.8%20156%20565.1%20149.2%20L565.1%20149.2%20Q558.1%20144.8%20549.9%20142.1%20Z%20M485.9%20208.8%20L485.9%20161.7%20L509.3%20161.7%20Q516.1%20161.7%20521.7%20162.9%20Q527.3%20164.2%20531.6%20166.9%20Q536%20169.6%20538.4%20174%20Q540.9%20178.3%20540.9%20184.3%20L540.9%20184.3%20Q540.9%20193.6%20536.7%20198.9%20Q532.5%20204.2%20525.4%20206.5%20Q518.3%20208.8%20509.3%20208.8%20L509.3%20208.8%20L485.9%20208.8%20Z%20M504.9%20129.6%20L485.9%20129.6%20L485.9%2089.5%20L504.9%2089.5%20Q516.9%2089.5%20523.5%2094.4%20Q530%2099.3%20530%20109.1%20L530%20109.1%20Q530%20115.7%20527%20120.2%20Q524%20124.7%20518.4%20127.1%20Q512.8%20129.6%20504.9%20129.6%20L504.9%20129.6%20Z%20M690.2%2053.9%20L620.7%2053.9%20L620.7%20244.5%20L666.7%20244.5%20L666.7%20178.3%20L680.9%20178.3%20L721.8%20244.5%20L775.7%20244.5%20L726.1%20172.6%20Q728.6%20171.5%20731%20170.4%20L731%20170.4%20Q747.4%20162.5%20755.8%20148.5%20Q764.2%20134.5%20764.2%20116.2%20L764.2%20116.2%20Q764.2%2097.7%20755.8%2083.7%20Q747.4%2069.6%20731%2061.8%20Q714.7%2053.9%20690.2%2053.9%20L690.2%2053.9%20Z%20M686.9%20142.6%20L666.7%20142.6%20L666.7%2092.8%20L686.9%2092.8%20Q696.1%2092.8%20702.8%2095.8%20Q709.5%2098.8%20713%20104.4%20Q716.6%20110%20716.6%20117.9%20Q716.6%20125.8%20713%20131.3%20Q709.5%20136.9%20702.8%20139.8%20Q696.1%20142.6%20686.9%20142.6%20L686.9%20142.6%20Z%20M834.8%20149.2%20L834.8%20149.2%20Q834.8%20132.3%20841.5%20119.4%20Q848.1%20106.4%20860.3%2099.1%20Q872.4%2091.7%20888.7%2091.7%20L888.7%2091.7%20Q905.3%2091.7%20917.3%2099.1%20Q929.3%20106.4%20935.8%20119.4%20Q942.4%20132.3%20942.4%20149.2%20L942.4%20149.2%20Q942.4%20166.1%20935.7%20179%20Q929%20191.9%20916.9%20199.3%20Q904.8%20206.7%20888.7%20206.7%20L888.7%20206.7%20Q872.4%20206.7%20860.3%20199.3%20Q848.1%20191.9%20841.5%20179%20Q834.8%20166.1%20834.8%20149.2%20Z%20M786%20149.2%20L786%20149.2%20Q786%20171.2%20793.5%20189.8%20Q801%20208.3%20814.8%20221.9%20Q828.5%20235.5%20847.3%20243%20Q866.1%20250.5%20888.7%20250.5%20L888.7%20250.5%20Q911.1%20250.5%20929.8%20243%20Q948.6%20235.5%20962.4%20221.9%20Q976.1%20208.3%20983.6%20189.8%20Q991.1%20171.2%20991.1%20149.2%20L991.1%20149.2%20Q991.1%20127.1%20983.5%20108.9%20Q975.9%2090.6%20962%2077.3%20Q948.1%2063.9%20929.4%2056.7%20Q910.8%2049.5%20888.7%2049.5%20L888.7%2049.5%20Q866.9%2049.5%20848.1%2056.7%20Q829.3%2063.9%20815.4%2077.3%20Q801.6%2090.6%20793.8%20108.9%20Q786%20127.1%20786%20149.2%20Z%20M1041.5%20177.5%20L1041.5%20177.5%20L1009.4%20200.7%20Q1015.9%20214.3%201027.6%20225.7%20Q1039.3%20237.2%201055.3%20243.8%20Q1071.2%20250.5%201089.7%20250.5%20L1089.7%20250.5%20Q1103.1%20250.5%201115.7%20246.6%20Q1128.4%20242.6%201138.3%20235%20Q1148.3%20227.4%201154.1%20216.1%20Q1160%20204.7%201160%20190.3%20L1160%20190.3%20Q1160%20178.3%201156.2%20169.1%20Q1152.4%20159.8%201145.7%20152.7%20Q1139%20145.6%201130.3%20140.6%20Q1121.6%20135.6%201111.5%20131.8%20L1111.5%20131.8%20Q1098.2%20127.1%201088.8%20123%20Q1079.4%20118.9%201074.3%20114%20Q1069.3%20109.1%201069.3%20102.6%20L1069.3%20102.6%20Q1069.3%2096.3%201074.5%2092.1%20Q1079.6%2087.9%201089.5%2087.9%20L1089.5%2087.9%20Q1096.8%2087.9%201103.2%2090.8%20Q1109.6%2093.6%201114.9%2098.7%20Q1120.2%20103.7%201124.3%20110.5%20L1124.3%20110.5%20L1159.5%2090.9%20Q1154.6%2081.1%201145.3%2071.6%20Q1136%2062%201122%2055.8%20Q1108%2049.5%201088.9%2049.5%20L1088.9%2049.5%20Q1070.4%2049.5%201055.3%2055.9%20Q1040.2%2062.3%201031.3%2074.6%20Q1022.5%2086.8%201022.5%20103.7%20L1022.5%20103.7%20Q1022.5%20117.9%201027.6%20127.8%20Q1032.8%20137.7%201040.7%20144.7%20Q1048.6%20151.6%201057.5%20156%20Q1066.3%20160.4%201073.1%20162.8%20L1073.1%20162.8%20Q1087%20168%201095.4%20172.1%20Q1103.9%20176.1%201107.7%20180.6%20Q1111.5%20185.1%201111.5%20192.5%20L1111.5%20192.5%20Q1111.5%20201.2%201105%20206.2%20Q1098.4%20211.3%201088.4%20211.3%20L1088.4%20211.3%20Q1078.8%20211.3%201070.3%20207.2%20Q1061.7%20203.1%201054.5%20195.5%20Q1047.2%20187.9%201041.5%20177.5%20Z'/%3E%3C/svg%3E");
+  --loader-wave: url("data:image/svg+xml,%3Csvg xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg' viewBox%3D'0 0 240 28' preserveAspectRatio%3D'none'%3E%3Cpath fill%3D'%23fff' d%3D'M0 14 Q30 0 60 14 T120 14 T180 14 T240 14 V28 H0Z'%2F%3E%3C%2Fsvg%3E");
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-accent);
+  color: #FFFFFF;
+  overflow: hidden;
+  isolation: isolate;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+/* Film grain over the whole loader, matches the site texture */
+#loading-screen.loader::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  pointer-events: none;
+  background-image: var(--texture-grain);
+  background-size: 220px 220px;
+  background-repeat: repeat;
+  opacity: 0.3;
+  mix-blend-mode: multiply;
+}
+
+/* Fade out when the counter reaches 100% */
+#loading-screen.loader.is-done {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.65s ease, visibility 0s linear 0.65s;
+}
+
+#loading-screen.loader.is-hidden {
+  display: none !important;
+}
+
+/* Center stage */
+.loader__stage {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 5vw;
+}
+
+/* Giant ROBROS wordmark cut-out — everything inside is visible only through the letters */
+.loader__word {
+  position: relative;
+  width: min(86vw, 1120px);
+  aspect-ratio: 4 / 1;
+  overflow: hidden;
+  background-color: #0A5FB0;
+  -webkit-mask-image: var(--loader-word-mask);
+  mask-image: var(--loader-word-mask);
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-position: center;
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 100%;
+  opacity: 0;
+  transform: translateY(-9%) scale(1.05);
+  animation: loaderWordIn 0.95s cubic-bezier(0.22, 0.61, 0.36, 1) 0.05s forwards;
+  will-change: transform, opacity;
+}
+
+/* Scrolling product collage inside the letters */
+.loader__collage {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px;
+  background-color: #0A5FB0;
+}
+
+.loader__col {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  animation: loaderColDown var(--dur, 16s) linear infinite;
+  animation-delay: var(--delay, 0s);
+  will-change: transform;
+}
+
+.loader__col--up {
+  animation-name: loaderColUp;
+}
+
+.loader__tile {
+  flex: 0 0 auto;
+  height: 168px;
+  padding-bottom: 10px;
+}
+
+.loader__tile img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 8px;
+  background-color: #EAF3FC;
+}
+
+/* Cool blue wash so the collage sits in the brand palette */
+.loader__tint {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  background-image: linear-gradient(
+    180deg,
+    rgba(0, 86, 168, 0.08) 0%,
+    rgba(0, 64, 130, 0.32) 100%
+  );
+}
+
+/* White liquid wave that rises from the bottom and fills the wordmark */
+.loader__wave {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 3;
+  height: 0%;
+  background-color: #FFFFFF;
+  pointer-events: none;
+  will-change: height;
+}
+
+.loader__wave::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: calc(100% - 1px);
+  height: 26px;
+  background-image: var(--loader-wave);
+  background-repeat: repeat-x;
+  background-size: 240px 26px;
+  background-position: 0 0;
+  animation: loaderWave 1.5s linear infinite;
+}
+
+/* Footer caption */
+.loader__foot {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: clamp(20px, 4vh, 42px) clamp(20px, 4vw, 48px);
+  padding-top: 0;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  line-height: 1;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.loader__brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.loader__brand::before {
+  content: '';
+  width: 24px;
+  height: 1px;
+  background-color: rgba(255, 255, 255, 0.65);
+}
+
+.loader__pct {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 2px;
+  font-variant-numeric: tabular-nums;
+}
+
+.loader__pct-label {
+  margin-right: 8px;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.loader__pct b {
+  display: inline-block;
+  min-width: 2ch;
+  text-align: right;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+}
+
+.loader__pct i {
+  font-style: normal;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+/* Animations */
+@keyframes loaderWordIn {
+  from {
+    opacity: 0;
+    transform: translateY(-9%) scale(1.05);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes loaderColUp {
+  from { transform: translate3d(0, 0, 0); }
+  to { transform: translate3d(0, -50%, 0); }
+}
+
+@keyframes loaderColDown {
+  from { transform: translate3d(0, -50%, 0); }
+  to { transform: translate3d(0, 0, 0); }
+}
+
+@keyframes loaderWave {
+  from { background-position: 0 0; }
+  to { background-position: 240px 0; }
+}
+
+/* No-JS: the inline <noscript> rule hides the loader */
+
+/* Tablet / mobile */
+@media (max-width: 767px) {
+  .loader__stage {
+    padding: 0 5vw;
+  }
+
+  .loader__word {
+    width: 90vw;
+  }
+
+  .loader__collage {
+    gap: 8px;
+    padding: 8px;
+  }
+
+  .loader__tile {
+    height: 134px;
+    padding-bottom: 8px;
+  }
+
+  .loader__wave::before {
+    height: 20px;
+    background-size: 240px 20px;
+  }
+
+  .loader__foot {
+    padding: 0 18px 22px;
+    font-size: 10px;
+    letter-spacing: 0.16em;
+  }
+
+  .loader__pct-label {
+    display: none;
+  }
+}
+
+/* Reduced motion: show the finished wordmark and skip the moving parts */
+@media (prefers-reduced-motion: reduce) {
+  .loader__word {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+
+  .loader__col,
+  .loader__wave::before {
+    animation: none;
+  }
+
+  #loading-screen.loader.is-done {
+    transition: opacity 0.25s ease, visibility 0s linear 0.25s;
+  }
+}

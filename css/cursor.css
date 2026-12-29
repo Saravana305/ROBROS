@@ -1,0 +1,38 @@
+/* =========================================
+   ROBROS INDUSTRIES — Custom Cursor
+   Pure White & Blue (#0074D3)
+   ========================================= */
+
+.custom-cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 14px;
+  height: 14px;
+  background-color: var(--color-accent);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9999;
+  transform: translate(-50%, -50%);
+  transition: var(--transition-base);
+  mix-blend-mode: difference;
+}
+
+.custom-cursor.hovered {
+  width: 36px;
+  height: 36px;
+  background-color: rgba(0, 116, 211, 0.14);
+  transform: translate(-50%, -50%);
+  border: 2px solid var(--color-accent);
+  box-shadow: 0 0 18px rgba(0, 116, 211, 0.35);
+}
+
+.custom-cursor.hidden {
+  display: none;
+}
+
+@media (hover: none) and (pointer: coarse) {
+  .custom-cursor {
+    display: none !important;
+  }
+}

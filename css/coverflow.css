@@ -1,0 +1,329 @@
+﻿/* =========================================
+   ROBROS INDUSTRIES â€” Looping Product Coverflow
+   Pure White & Blue (#0074D3)
+   ========================================= */
+
+.showcase {
+  overflow: hidden;
+}
+
+.coverflow {
+  position: relative;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 4px 0 12px;
+}
+
+.coverflow__viewport {
+  position: relative;
+  padding: 20px 0 14px;
+  outline: none;
+}
+
+.coverflow__viewport:focus-visible {
+  outline: 2px solid #FFFFFF;
+  outline-offset: -4px;
+  border-radius: var(--radius-lg);
+}
+
+.coverflow__stage {
+  position: relative;
+  height: 466px;
+  touch-action: pan-y;
+  user-select: none;
+  -webkit-user-select: none;
+  cursor: grab;
+}
+
+.coverflow__stage:active {
+  cursor: grabbing;
+}
+
+.coverflow__track {
+  position: absolute;
+  inset: 0;
+}
+
+.coverflow__track.no-anim .cover-card {
+  transition: none !important;
+}
+
+/* Individual product card */
+.cover-card {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  z-index: 1;
+  --dim: 0;
+  display: flex;
+  flex-direction: column;
+  width: clamp(220px, 23.1vw, 284px);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  text-decoration: none;
+  color: inherit;
+  box-shadow: 0 12px 26px rgba(26, 26, 46, 0.14);
+  transform: translate(-50%, 0);
+  transform-origin: 50% 60%;
+  transition: transform 0.55s cubic-bezier(0.22, 0.61, 0.36, 1),
+    opacity 0.55s ease,
+    box-shadow 0.4s ease,
+    border-color 0.4s ease;
+  will-change: transform, opacity;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  cursor: pointer;
+}
+
+/* Dimming veil for cards further from the centre */
+.cover-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: linear-gradient(180deg, rgba(26, 26, 46, 0.08) 0%, rgba(26, 26, 46, 0.55) 100%);
+  opacity: var(--dim, 0);
+  transition: opacity 0.55s ease;
+  pointer-events: none;
+}
+
+/* Centre (active) card â€” clean white highlight */
+.cover-card.is-active {
+  border-color: var(--color-accent);
+  box-shadow:
+    0 24px 46px rgba(0, 0, 0, 0.22),
+    0 0 0 3px rgba(255, 255, 255, 0.55);
+}
+
+.cover-card.is-active:hover {
+  box-shadow:
+    0 28px 52px rgba(0, 0, 0, 0.26),
+    0 0 0 4px rgba(255, 255, 255, 0.85);
+}
+
+.cover-card__im {
+  display: block;
+  width: 100%;
+  height: 235px;
+  overflow: hidden;
+  background-color: var(--color-surface);
+}
+
+.cover-card__im img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  transition: transform 0.5s ease;
+  pointer-events: none;
+}
+
+.cover-card.is-active:hover .cover-card__im img {
+  transform: scale(1.06);
+}
+
+.cover-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 13px 15px 15px;
+  min-height: 81px;
+  background-color: var(--color-surface);
+}
+
+.cover-card__tag {
+  font-size: 10px;
+  font-weight: var(--weight-bold);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+}
+
+.cover-card h3,
+.cover-card__name {
+  margin: 0;
+  font-size: var(--text-base);
+  font-weight: var(--weight-semibold);
+  color: var(--color-dark);
+  line-height: 1.3;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Prev / Next arrows */
+.coverflow__nav {
+  position: absolute;
+  top: calc(50% - 20px);
+  transform: translateY(-50%);
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-full);
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-accent);
+  background-color: #FFFFFF;
+  box-shadow: 0 8px 20px rgba(26, 26, 46, 0.22);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
+  z-index: 300;
+}
+
+.coverflow__nav:hover {
+  transform: translateY(-50%) scale(1.08);
+  background-color: #FFFFFF;
+  box-shadow: 0 10px 24px rgba(26, 26, 46, 0.3), 0 0 0 3px rgba(255, 255, 255, 0.35);
+}
+
+.coverflow__nav:active {
+  transform: translateY(-50%) scale(0.96);
+}
+
+.coverflow__nav:focus-visible {
+  outline: 2px solid #FFFFFF;
+  outline-offset: 3px;
+}
+
+.coverflow__nav svg {
+  width: 20px;
+  height: 20px;
+  display: block;
+}
+
+.coverflow__nav--prev {
+  left: max(14px, calc(50% - 610px));
+}
+
+.coverflow__nav--next {
+  right: max(14px, calc(50% - 610px));
+}
+
+/* Pagination dots */
+.coverflow__dots {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  padding-bottom: 6px;
+}
+
+.coverflow__dots button {
+  width: 8px;
+  height: 8px;
+  padding: 0;
+  border: none;
+  border-radius: var(--radius-full);
+  background-color: rgba(255, 255, 255, 0.45);
+  cursor: pointer;
+  transition: width 0.3s ease, background-color 0.3s ease;
+}
+
+.coverflow__dots button:hover {
+  background-color: rgba(255, 255, 255, 0.85);
+}
+
+.coverflow__dots button.on {
+  width: 26px;
+  background-color: #FFFFFF;
+}
+
+/* No-JS fallback: plain responsive grid */
+.coverflow:not(.is-ready) .coverflow__stage {
+  height: auto;
+  cursor: default;
+}
+
+.coverflow:not(.is-ready) .coverflow__track {
+  position: static;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 16px;
+  padding: 0 16px;
+}
+
+.coverflow:not(.is-ready) .cover-card {
+  position: relative;
+  left: auto;
+  width: auto;
+  transform: none;
+}
+
+.coverflow:not(.is-ready) .coverflow__nav,
+.coverflow:not(.is-ready) .coverflow__dots {
+  display: none;
+}
+
+@media (max-width: 767px) {
+  .coverflow__stage {
+    height: 408px;
+  }
+
+  .cover-card__im {
+    height: 180px;
+  }
+
+  .cover-card__body {
+    padding: 11px 13px 13px;
+    min-height: 73px;
+  }
+
+  .cover-card h3,
+.cover-card__name {
+    font-size: var(--text-sm);
+  }
+
+  .coverflow__nav {
+    width: 40px;
+    height: 40px;
+  }
+
+  .coverflow__nav svg {
+    width: 16px;
+    height: 16px;
+  }
+
+  .coverflow__nav--prev {
+    left: 8px;
+  }
+
+  .coverflow__nav--next {
+    right: 8px;
+  }
+
+  .coverflow__dots {
+    gap: 6px;
+  }
+}
+
+@media (max-width: 480px) {
+  .coverflow__stage {
+    height: 392px;
+  }
+
+  .cover-card__im {
+    height: 163px;
+  }
+
+  .coverflow__nav--prev {
+    left: 4px;
+  }
+
+  .coverflow__nav--next {
+    right: 4px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cover-card,
+  .cover-card::after,
+  .cover-card__im img,
+  .coverflow__dots button {
+    transition: none;
+  }
+}
