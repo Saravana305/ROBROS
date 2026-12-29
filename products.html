@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#FFFFFF" />
+  <title>Products | Robros Industries</title>
+  <meta name="description" content="Robros Industries — Complete product range: cleaning powders, washing soda, personal care, caustic soda, insecticides, rodent control, castor oil, neem oil, deepam oil." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/cursor.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+  <link rel="stylesheet" href="css/typography.css" />
+  <link rel="stylesheet" href="css/coverflow.css" />
+  <link rel="stylesheet" href="css/loader.css" />
+  <link rel="stylesheet" href="css/shop.css" />
+</head>
+<body class="p-products">
+
+  <!-- Loading Screen -->
+  <div id="loading-screen" class="loader" role="status" aria-label="Loading Robros Industries">
+    <div class="loader__stage" aria-hidden="true">
+      <div class="loader__word">
+        <div class="loader__collage" data-loader-collage></div>
+        <div class="loader__tint"></div>
+        <div class="loader__wave" data-loader-wave></div>
+      </div>
+    </div>
+    <div class="loader__foot" aria-hidden="true">
+      <span class="loader__brand">Robros Industries</span>
+      <span class="loader__pct"><span class="loader__pct-label">Loading</span><b data-loader-count>0</b><i>%</i></span>
+    </div>
+  </div>
+  <noscript><style>#loading-screen.loader{display:none !important}</style></noscript>
+
+  <!-- Grain Overlay -->
+  <div class="grain-overlay"></div>
+
+  <!-- Custom cursor -->
+  <div class="custom-cursor hidden" id="customCursor"></div>
+
+  <!-- Top Strip -->
+  <div class="strip">
+    <div class="wrap">
+      <div class="strip__l">
+        <b>Estd. 2020</b>
+        <a href="tel:+919843143215">+91 98431 43215</a>
+        <a href="mailto:robrosind@gmail.com">robrosind@gmail.com</a>
+      </div>
+      <span>Veerakeralam, Coimbatore · Tamil Nadu</span>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="hdr" id="siteHeader">
+    <div class="wrap">
+      <a class="logo" href="index.html" aria-label="Robros Industries homepage">
+        <img src="assets/logo.png" alt="Robros Industries Logo" width="160" height="100" />
+        <span>
+          <b>Robros<span class="text-blue">industries</span></b>
+          <i>Cleaning &amp; Household Care Solutions</i>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <div class="dropdown">
+          <a href="catalogue.html">Catalogue <span style="font-size:var(--text-xs); font-weight:var(--weight-regular);">▾</span></a>
+          <div class="dropdown-menu">
+            <a href="products.html#oil-products">Oil Products</a>
+            <a href="products.html#cleaning-products">Cleaning Products</a>
+            <a href="products.html#insecticides-products">Insecticides Products</a>
+            <a href="assets/robros-catalog.pdf" download>Full Catalogue PDF</a>
+          </div>
+        </div>
+        <a href="contact.html">Contact Us</a>
+        <button class="nav__auth" type="button" data-shop-auth-open="signin" data-auth-role-preset="wholesale">Sign in Distributors</button>
+      </nav>
+
+      <div class="hdr-end">
+        <a class="btn btn--primary" href="contact.html">Send Enquiry</a>
+        <button class="burger" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Menu">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="op"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="cl"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mnav" id="mnav">
+      <a href="index.html">Home</a>
+      <a href="catalogue.html">Catalogue</a>
+      <a href="contact.html">Contact Us</a>
+      <button class="mnav__auth" type="button" data-shop-auth-open="signin" data-auth-role-preset="wholesale">Sign in Distributors</button>
+      <div class="mcta">
+        <a class="btn btn--primary" href="contact.html">Send Enquiry</a>
+        <a class="btn btn--line" href="tel:+919843143215">Call +91 98431 43215</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Header -->
+  <section class="sec band-grad" style="padding: var(--space-9) 0;">
+    <div class="wrap">
+      <span class="kicker">Product Range</span>
+      <h1 class="ttl">Our Product Collection</h1>
+      <div class="hr-accent" style="margin-bottom: var(--space-4);"></div>
+      <p class="lede" style="max-width: 60ch;">Quality cleaning and household care products manufactured in Coimbatore. Browse our complete range by division below.</p>
+    </div>
+  </section>
+
+  <!-- ROBROS Traditional Oils Products -->
+  <section class="sec oil-sec" id="oil-products" style="padding: var(--space-10) 0;">
+    <div class="wrap oil-sec__wrap">
+      <div class="oil-head reveal">
+        <span class="kicker text-blue">Oil Division</span>
+        <h2 class="ttl" style="color: var(--color-dark);">ROBROS Traditional Oils Products</h2>
+        <div class="hr-accent"></div>
+      </div>
+      <figure class="fig oil-fig reveal reveal--delay-1">
+        <img src="assets/images/Oil Product -GEMINI.png" alt="ROBROS Traditional Oils Products" width="889" height="500" loading="lazy">
+        <figcaption>GEMINI Oil Products — Premium Quality</figcaption>
+      </figure>
+      <div class="oil-products oil-products--grid reveal reveal--delay-2">
+        <article class="oil-item" data-product="pooja-oil">
+          <button class="oil-item__media" type="button" data-shop-view="pooja-oil" aria-label="View Pooja Oil (Deepam Oil) details">
+            <span class="oil-item__im"><img src="assets/images/Deepam Oil.png" alt="Pooja Oil (Deepam Oil)" width="650" height="375" loading="lazy"></span>
+          </button>
+          <div class="oil-item__body">
+            <span class="oil-item__sizes"><b>Available in</b> 1Liter, 500ml, 250ml, 100ml, 50ml</span>
+            <h3><button class="oil-item__name" type="button" data-shop-view="pooja-oil">Pooja Oil (Deepam Oil)</button></h3>
+            <p>A traditional oil for lighting diyas during daily pooja, festivals and auspicious occasions. Brings warmth and devotion to every prayer.</p>
+          </div>
+        </article>
+        <article class="oil-item" data-product="castor-oil">
+          <button class="oil-item__media" type="button" data-shop-view="castor-oil" aria-label="View Castor Oil details">
+            <span class="oil-item__im"><img src="assets/images/Castor Oil.png" alt="Castor Oil" width="650" height="375" loading="lazy"></span>
+          </button>
+          <div class="oil-item__body">
+            <span class="oil-item__sizes"><b>Available in</b> 1Liter, 500ml, 250ml, 100ml, 50ml</span>
+            <h3><button class="oil-item__name" type="button" data-shop-view="castor-oil">Castor Oil</button></h3>
+            <p>A traditional natural oil valued for its versatile household applications and long-standing place in everyday practices.</p>
+          </div>
+        </article>
+        <article class="oil-item" data-product="neem-oil">
+          <button class="oil-item__media" type="button" data-shop-view="neem-oil" aria-label="View Neem Oil details">
+            <span class="oil-item__im"><img src="assets/images/Neem Oil.png" alt="Neem Oil" width="650" height="375" loading="lazy"></span>
+          </button>
+          <div class="oil-item__body">
+            <span class="oil-item__sizes"><b>Available in</b> 1Liter, 500ml, 250ml, 100ml, 50ml</span>
+            <h3><button class="oil-item__name" type="button" data-shop-view="neem-oil">Neem Oil</button></h3>
+            <p>A botanical oil derived from neem seeds, commonly used for gardening, plant care and traditional household applications.</p>
+          </div>
+        </article>
+        <article class="oil-item" data-product="punga-oil">
+          <button class="oil-item__media" type="button" data-shop-view="punga-oil" aria-label="View Punga Oil (Pongamia Oil) details">
+            <span class="oil-item__im"><img src="assets/images/Punga Oil.png" alt="Punga Oil (Pongamia Oil)" width="650" height="375" loading="lazy"></span>
+          </button>
+          <div class="oil-item__body">
+            <span class="oil-item__sizes"><b>Available in</b> 1Liter, 500ml, 250ml, 100ml, 50ml</span>
+            <h3><button class="oil-item__name" type="button" data-shop-view="punga-oil">Punga Oil (Pongamia Oil)</button></h3>
+            <p>A traditional plant-based oil obtained from Pongamia seeds, valued for its various traditional and household applications.</p>
+          </div>
+        </article>
+        <article class="oil-item" data-product="illupai-oil">
+          <button class="oil-item__media" type="button" data-shop-view="illupai-oil" aria-label="View Illupai Oil (Mahua Oil) details">
+            <span class="oil-item__im"><img src="assets/images/Illupai Oil.png" alt="Illupai Oil (Mahua Oil)" width="650" height="375" loading="lazy"></span>
+          </button>
+          <div class="oil-item__body">
+            <span class="oil-item__sizes"><b>Available in</b> 1Liter, 500ml, 250ml, 100ml, 50ml</span>
+            <h3><button class="oil-item__name" type="button" data-shop-view="illupai-oil">Illupai Oil (Mahua Oil)</button></h3>
+            <p>A traditional oil extracted from Illupai seeds, associated with cultural practices, traditional lamp lighting and household uses.</p>
+          </div>
+        </article>
+      </div>
+      <div class="oil-foot reveal reveal--delay-2">
+        <p class="oil-tagline">ROBROS – Pure Traditional Oils for Everyday Needs.</p>
+        <p class="oil-explore">
+          <a class="tlink-comp" href="products.html#oil-products">Explore all oil products <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Household Products -->
+  <section class="sec" id="cleaning-products" style="padding: var(--space-10) 0;">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Household Division</span>
+        <h2 class="ttl-sm">Cleaning essentials for every home</h2>
+        <div class="hr-accent"></div>
+      </div>
+      <div class="cat">
+        <article class="item reveal" data-product="bleaching-powder" data-shop-card>
+            <button class="item__media" type="button" data-shop-view="bleaching-powder" aria-label="View Bleaching Powder details">
+              <span class="item__im"><img src="assets/images/Bleaching Powder.png" alt="Bleaching powder" width="600" height="600" loading="lazy"></span>
+            </button>
+            <h3><button class="item__title" type="button" data-shop-view="bleaching-powder">Bleaching Powder</button></h3>
+            <span class="sizes"><span>500 g</span><span>1 Kg</span><span>5 Kg</span></span>
+            <span class="count">3 pack sizes</span>
+          </article>
+        <article class="item reveal reveal--delay-1" data-product="blueron-bluing-powder" data-shop-card>
+            <button class="item__media" type="button" data-shop-view="blueron-bluing-powder" aria-label="View Blueron Bluing Powder details">
+              <span class="item__im"><img src="assets/images/Blueron Bluing Powder (Sparking Whiteness).png" alt="Blueron Bluing Powder" width="600" height="600" loading="lazy"></span>
+            </button>
+            <h3><button class="item__title" type="button" data-shop-view="blueron-bluing-powder">Blueron Bluing Powder</button></h3>
+            <span class="sizes"><span>1kg</span></span>
+            <span class="count">1 pack size</span>
+          </article>
+        <article class="item reveal reveal--delay-2" data-product="blueron" data-shop-card>
+            <button class="item__media" type="button" data-shop-view="blueron" aria-label="View Blueron details">
+              <span class="item__im"><img src="assets/images/Blueron.png" alt="Blueron" width="600" height="600" loading="lazy"></span>
+            </button>
+            <h3><button class="item__title" type="button" data-shop-view="blueron">Blueron</button></h3>
+            <span class="sizes"><span>1kg</span></span>
+            <span class="count">1 pack size</span>
+          </article>
+        <article class="item reveal reveal--delay-3" data-product="launstar" data-shop-card>
+            <button class="item__media" type="button" data-shop-view="launstar" aria-label="View Launstar details">
+              <span class="item__im"><img src="assets/images/Launstar.png" alt="Launstar" width="600" height="600" loading="lazy"></span>
+            </button>
+            <h3><button class="item__title" type="button" data-shop-view="launstar">Launstar</button></h3>
+            <span class="sizes"><span>1kg (box)</span><span>1kg</span><span>500g</span><span>250g</span></span>
+            <span class="count">4 pack sizes</span>
+          </article>
+        <article class="item reveal reveal--delay-3" data-product="washing-soda" data-shop-card>
+            <button class="item__media" type="button" data-shop-view="washing-soda" aria-label="View Washing Soda details">
+              <span class="item__im"><img src="assets/images/Washing Soda.png" alt="Washing soda" width="600" height="600" loading="lazy"></span>
+            </button>
+            <h3><button class="item__title" type="button" data-shop-view="washing-soda">Washing Soda</button></h3>
+            <span class="sizes"><span>500 g</span><span>1 Kg</span><span>5 Kg</span></span>
+            <span class="count">3 pack sizes</span>
+          </article>
+        <article class="item reveal reveal--delay-3" data-product="caustic-soda" data-shop-card>
+            <button class="item__media" type="button" data-shop-view="caustic-soda" aria-label="View Caustic Soda details">
+              <span class="item__im"><img src="assets/images/Caustic Soda.png" alt="Caustic soda" width="600" height="600" loading="lazy"></span>
+            </button>
+            <h3><button class="item__title" type="button" data-shop-view="caustic-soda">Caustic Soda</button></h3>
+            <span class="sizes"><span>1kg</span></span>
+            <span class="count">1 pack size</span>
+          </article>
+        <article class="item reveal reveal--delay-4" data-product="premier-toilet-cleaner" data-shop-card>
+            <button class="item__media" type="button" data-shop-view="premier-toilet-cleaner" aria-label="View Premier Toilet Cleaner details">
+              <span class="item__im"><img src="assets/images/Premier Toilet Cleaner.png" alt="Premier Toilet Cleaner" width="600" height="600" loading="lazy"></span>
+            </button>
+            <h3><button class="item__title" type="button" data-shop-view="premier-toilet-cleaner">Premier Toilet Cleaner</button></h3>
+            <span class="sizes"><span>1Liter</span><span>500ml</span></span>
+            <span class="count">2 pack sizes</span>
+          </article>
+        <article class="item reveal reveal--delay-5" data-product="floric-floor-cleaner" data-shop-card>
+            <button class="item__media" type="button" data-shop-view="floric-floor-cleaner" aria-label="View Floric Floor Cleaner details">
+              <span class="item__im"><img src="assets/images/FLORIC Products.png" alt="Floric Floor Cleaner" width="600" height="600" loading="lazy"></span>
+            </button>
+            <h3><button class="item__title" type="button" data-shop-view="floric-floor-cleaner">Floric Floor Cleaner</button></h3>
+            <span class="sizes"><span>1Liter</span><span>500ml</span></span>
+            <span class="count">2 pack sizes</span>
+          </article>
+        <article class="item reveal reveal--delay-6" data-product="phenolic" data-shop-card>
+            <button class="item__media" type="button" data-shop-view="phenolic" aria-label="View Phenolic details">
+              <span class="item__im"><img src="assets/images/Phenolic.png" alt="Phenolic" width="600" height="600" loading="lazy"></span>
+            </button>
+            <h3><button class="item__title" type="button" data-shop-view="phenolic">Phenolic</button></h3>
+            <span class="sizes"><span>1Liter</span><span>500ml</span></span>
+            <span class="count">2 pack sizes</span>
+          </article>
+        <article class="item reveal reveal--delay-7" data-product="sopal-liquid-soap" data-shop-card>
+            <button class="item__media" type="button" data-shop-view="sopal-liquid-soap" aria-label="View Sopal Liquid Soap details">
+              <span class="item__im"><img src="assets/images/Sopal.png" alt="Sopal Liquid Soap" width="600" height="600" loading="lazy"></span>
+            </button>
+            <h3><button class="item__title" type="button" data-shop-view="sopal-liquid-soap">Sopal Liquid Soap</button></h3>
+            <span class="sizes"><span>1Liter</span><span>500ml</span></span>
+            <span class="count">2 pack sizes</span>
+          </article>
+        <article class="item reveal reveal--delay-8" data-product="doctor-phanyal" data-shop-card>
+            <button class="item__media" type="button" data-shop-view="doctor-phanyal" aria-label="View Doctor Phanyal details">
+              <span class="item__im"><img src="assets/images/Doctor Phanyal.png" alt="Doctor Phanyal" width="600" height="600" loading="lazy"></span>
+            </button>
+            <h3><button class="item__title" type="button" data-shop-view="doctor-phanyal">Doctor Phanyal</button></h3>
+            <span class="sizes"><span>500ml</span></span>
+            <span class="count">1 pack size</span>
+          </article>
+        <article class="item reveal reveal--delay-8" data-product="master-sanitary-fluid" data-shop-card>
+            <button class="item__media" type="button" data-shop-view="master-sanitary-fluid" aria-label="View Master Sanitary Fluid details">
+              <span class="item__im"><img src="assets/images/Master Sanitary Fluid.png" alt="Master Sanitary Fluid" width="600" height="600" loading="lazy"></span>
+            </button>
+            <h3><button class="item__title" type="button" data-shop-view="master-sanitary-fluid">Master Sanitary Fluid</button></h3>
+            <span class="sizes"><span>500ml</span></span>
+            <span class="count">1 pack size</span>
+          </article>
+        <article class="item reveal reveal--delay-8" data-product="clorex-disinfectant" data-shop-card>
+            <button class="item__media" type="button" data-shop-view="clorex-disinfectant" aria-label="View Clorex Disinfectant Liquid details">
+              <span class="item__im"><img src="assets/images/_0028__0003_7-CLOREX.png" alt="Clorex Disinfectant Liquid" width="600" height="600" loading="lazy"></span>
+            </button>
+            <h3><button class="item__title" type="button" data-shop-view="clorex-disinfectant">Clorex Disinfectant Liquid</button></h3>
+            <span class="sizes"><span>1Liter</span><span>500ml</span></span>
+            <span class="count">2 pack sizes</span>
+          </article>
+        <article class="item reveal reveal--delay-8" data-product="bathroom-cleaner" data-shop-card>
+            <button class="item__media" type="button" data-shop-view="bathroom-cleaner" aria-label="View Bathroom Cleaner details">
+              <span class="item__im"><img src="assets/images/_0029__0002_8-BATHROOM-CLEANER.png" alt="Bathroom Cleaner" width="600" height="600" loading="lazy"></span>
+            </button>
+            <h3><button class="item__title" type="button" data-shop-view="bathroom-cleaner">Bathroom Cleaner</button></h3>
+            <span class="sizes"><span>1Liter</span><span>500ml</span></span>
+            <span class="count">2 pack sizes</span>
+          </article>
+        <article class="item reveal reveal--delay-8" data-product="glasser-glass-cleaner" data-shop-card>
+            <button class="item__media" type="button" data-shop-view="glasser-glass-cleaner" aria-label="View Glasser Glass Cleaner details">
+              <span class="item__im"><img src="assets/images/_0030__0001_9-GLASSER.png" alt="Glasser Glass Cleaner" width="600" height="600" loading="lazy"></span>
+            </button>
+            <h3><button class="item__title" type="button" data-shop-view="glasser-glass-cleaner">Glasser Glass Cleaner</button></h3>
+            <span class="sizes"><span>1Liter</span><span>500ml</span></span>
+            <span class="count">2 pack sizes</span>
+          </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Looping Product Showcase -->
+  <section class="sec showcase" aria-label="Featured products" style="padding: var(--space-10) 0;">
+    <div class="wrap">
+      <div class="sec-head" style="max-width: 660px;">
+        <span class="kicker">Product Showcase</span>
+        <h2 class="ttl">Browse the range in motion</h2>
+        <div class="hr-accent"></div>
+        <p class="lede">Swipe, drag or use the arrows to loop through Robros products across every division.</p>
+      </div>
+    </div>
+    <div class="coverflow" data-coverflow>
+      <div class="coverflow__viewport" data-coverflow-viewport tabindex="0" role="group" aria-roledescription="carousel" aria-label="Featured Robros products">
+        <button class="coverflow__nav coverflow__nav--prev" type="button" data-coverflow-prev aria-label="Previous product">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+        </button>
+        <div class="coverflow__stage" data-coverflow-stage>
+          <div class="coverflow__track" data-coverflow-track>
+            <article class="cover-card" data-product="bleaching-powder" data-cover-item>
+                <button class="cover-card__open" type="button" data-shop-view="bleaching-powder" aria-label="View Bleaching Powder details">
+                  <span class="cover-card__im"><img src="assets/images/Bleaching Powder.png" alt="Bleaching Powder" width="500" height="500" loading="lazy"></span>
+                  <span class="cover-card__body">
+                    <span class="cover-card__tag">Household</span>
+                    <span class="cover-card__name">Bleaching Powder</span>
+                  </span>
+                </button>
+              </article>
+            <article class="cover-card" data-product="blueron" data-cover-item>
+                <button class="cover-card__open" type="button" data-shop-view="blueron" aria-label="View Blueron details">
+                  <span class="cover-card__im"><img src="assets/images/Blueron.png" alt="Blueron" width="500" height="500" loading="lazy"></span>
+                  <span class="cover-card__body">
+                    <span class="cover-card__tag">Household</span>
+                    <span class="cover-card__name">Blueron</span>
+                  </span>
+                </button>
+              </article>
+            <article class="cover-card" data-product="launstar" data-cover-item>
+                <button class="cover-card__open" type="button" data-shop-view="launstar" aria-label="View Launstar details">
+                  <span class="cover-card__im"><img src="assets/images/Launstar.png" alt="Launstar" width="500" height="500" loading="lazy"></span>
+                  <span class="cover-card__body">
+                    <span class="cover-card__tag">Household</span>
+                    <span class="cover-card__name">Launstar</span>
+                  </span>
+                </button>
+              </article>
+            <article class="cover-card" data-product="washing-soda" data-cover-item>
+                <button class="cover-card__open" type="button" data-shop-view="washing-soda" aria-label="View Washing Soda details">
+                  <span class="cover-card__im"><img src="assets/images/Washing Soda.png" alt="Washing Soda" width="500" height="500" loading="lazy"></span>
+                  <span class="cover-card__body">
+                    <span class="cover-card__tag">Household</span>
+                    <span class="cover-card__name">Washing Soda</span>
+                  </span>
+                </button>
+              </article>
+            <article class="cover-card" data-product="caustic-soda" data-cover-item>
+                <button class="cover-card__open" type="button" data-shop-view="caustic-soda" aria-label="View Caustic Soda details">
+                  <span class="cover-card__im"><img src="assets/images/Caustic Soda.png" alt="Caustic Soda" width="500" height="500" loading="lazy"></span>
+                  <span class="cover-card__body">
+                    <span class="cover-card__tag">Chemical</span>
+                    <span class="cover-card__name">Caustic Soda</span>
+                  </span>
+                </button>
+              </article>
+            <article class="cover-card" data-product="premier-toilet-cleaner" data-cover-item>
+                <button class="cover-card__open" type="button" data-shop-view="premier-toilet-cleaner" aria-label="View Premier Toilet Cleaner details">
+                  <span class="cover-card__im"><img src="assets/images/Premier Toilet Cleaner.png" alt="Premier Toilet Cleaner" width="500" height="500" loading="lazy"></span>
+                  <span class="cover-card__body">
+                    <span class="cover-card__tag">Household</span>
+                    <span class="cover-card__name">Premier Toilet Cleaner</span>
+                  </span>
+                </button>
+              </article>
+            <article class="cover-card" data-product="phenolic" data-cover-item>
+                <button class="cover-card__open" type="button" data-shop-view="phenolic" aria-label="View Phenolic details">
+                  <span class="cover-card__im"><img src="assets/images/Phenolic.png" alt="Phenolic" width="500" height="500" loading="lazy"></span>
+                  <span class="cover-card__body">
+                    <span class="cover-card__tag">Household</span>
+                    <span class="cover-card__name">Phenolic</span>
+                  </span>
+                </button>
+              </article>
+            <article class="cover-card" data-product="glasser-glass-cleaner" data-cover-item>
+                <button class="cover-card__open" type="button" data-shop-view="glasser-glass-cleaner" aria-label="View Glasser Glass Cleaner details">
+                  <span class="cover-card__im"><img src="assets/images/_0030__0001_9-GLASSER.png" alt="Glasser Glass Cleaner" width="500" height="500" loading="lazy"></span>
+                  <span class="cover-card__body">
+                    <span class="cover-card__tag">Household</span>
+                    <span class="cover-card__name">Glasser Glass Cleaner</span>
+                  </span>
+                </button>
+              </article>
+            <article class="cover-card" data-product="sopal-liquid-soap" data-cover-item>
+                <button class="cover-card__open" type="button" data-shop-view="sopal-liquid-soap" aria-label="View Sopal Liquid Soap details">
+                  <span class="cover-card__im"><img src="assets/images/Sopal.png" alt="Sopal Liquid Soap" width="500" height="500" loading="lazy"></span>
+                  <span class="cover-card__body">
+                    <span class="cover-card__tag">Household</span>
+                    <span class="cover-card__name">Sopal Liquid Soap</span>
+                  </span>
+                </button>
+              </article>
+            <article class="cover-card" data-product="rapid-killer" data-cover-item>
+                <button class="cover-card__open" type="button" data-shop-view="rapid-killer" aria-label="View RAPID KILLER details">
+                  <span class="cover-card__im"><img src="assets/images/Pestinok Rapid Killer.png" alt="RAPID KILLER" width="500" height="500" loading="lazy"></span>
+                  <span class="cover-card__body">
+                    <span class="cover-card__tag">Pest Control</span>
+                    <span class="cover-card__name">RAPID KILLER</span>
+                  </span>
+                </button>
+              </article>
+            <article class="cover-card" data-product="pestinok" data-cover-item>
+                <button class="cover-card__open" type="button" data-shop-view="pestinok" aria-label="View PESTINOK details">
+                  <span class="cover-card__im"><img src="assets/images/Boyas-27 all products.png" alt="PESTINOK" width="500" height="500" loading="lazy"></span>
+                  <span class="cover-card__body">
+                    <span class="cover-card__tag">Pest Control</span>
+                    <span class="cover-card__name">PESTINOK</span>
+                  </span>
+                </button>
+              </article>
+            <article class="cover-card" data-product="blueron-bluing-powder" data-cover-item>
+                <button class="cover-card__open" type="button" data-shop-view="blueron-bluing-powder" aria-label="View Blueron Bluing Powder details">
+                  <span class="cover-card__im"><img src="assets/images/Blueron Bluing Powder (Sparking Whiteness).png" alt="Blueron Bluing Powder" width="500" height="500" loading="lazy"></span>
+                  <span class="cover-card__body">
+                    <span class="cover-card__tag">Household</span>
+                    <span class="cover-card__name">Blueron Bluing Powder</span>
+                  </span>
+                </button>
+              </article>
+          </div>
+        </div>
+        <button class="coverflow__nav coverflow__nav--next" type="button" data-coverflow-next aria-label="Next product">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+        </button>
+      </div>
+      <div class="coverflow__dots" data-coverflow-dots role="group" aria-label="Choose a featured product"></div>
+    </div>
+  </section>
+
+  <!-- Chemical Products -->
+  <section class="sec" id="insecticides-products">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Chemical Division</span>
+        <h2 class="ttl-sm">Pesticides</h2>
+        <h3 style="font-size: var(--text-lg); margin-top: var(--space-2);">Industrial and household chemicals</h3>
+        <div class="hr-accent"></div>
+      </div>
+      <div class="cat">
+        <article class="item reveal" data-product="rapid-killer" data-shop-card>
+            <button class="item__media" type="button" data-shop-view="rapid-killer" aria-label="View RAPID KILLER – Ant &amp; Creeping Pest Killer Powder details">
+              <span class="item__im"><img src="assets/images/Pestinok Rapid Killer.png" alt="RAPID KILLER" style="object-fit: cover; object-position: center; width: 100%; height: 100%;" loading="lazy"></span>
+            </button>
+            <h3><button class="item__title" type="button" data-shop-view="rapid-killer">RAPID KILLER – Ant &amp; Creeping Pest Killer Powder</button></h3>
+          </article>
+        <article class="item reveal reveal--delay-1" data-product="pestinok" data-shop-card>
+            <button class="item__media" type="button" data-shop-view="pestinok" aria-label="View PESTINOK – Ant &amp; Creeping Pest Killer Powder details">
+              <span class="item__im"><img src="assets/images/Boyas-27 all products.png" alt="PESTINOK" style="object-fit: cover; object-position: center; width: 100%; height: 100%;" loading="lazy"></span>
+            </button>
+            <h3><button class="item__title" type="button" data-shop-view="pestinok">PESTINOK – Ant &amp; Creeping Pest Killer Powder</button></h3>
+          </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bottom Blue Band: CTA + Footer -->
+  <div class="bottom-band">
+  <!-- CTA Download -->
+  <section class="sec bottom-band__cta" style="text-align: center; padding: var(--space-10) 0;">
+    <div class="wrap reveal">
+      <span class="kicker">Need the full list?</span>
+      <h2 class="ttl">Download our product catalogue</h2>
+      <div class="hr-accent" style="margin: 0 auto var(--space-6);"></div>
+      <a href="assets/robros-catalog.pdf" class="btn btn--primary" download>Download Catalogue PDF</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="ftr">
+    <div class="wrap">
+      <div class="ftr-grid">
+        <div class="ftr-about">
+          <img src="assets/logo.png" alt="Robros Industries Logo" width="160" height="100" loading="lazy">
+          <h4>About Us</h4>
+          <p>Robros Industries produces household supplies and chemical products for homes and businesses across Tamil Nadu. Our commitment to quality, safety, and on-time delivery has made us a preferred partner for retailers and distributors.</p>
+        </div>
+
+        <div>
+          <h4>Quick Links</h4>
+          <ul class="flist">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="catalogue.html">Catalogue</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Contact Us</h4>
+          <ul class="fcon">
+            <li><b>Phone</b><a href="tel:+919843143215">+91 98431 43215</a></li>
+            <li><b>Email</b><a href="mailto:robrosind@gmail.com">robrosind@gmail.com</a></li>
+            <li><b>Address</b><span>2E, Manoj Nagar, Veerakeralam, Coimbatore, Tamil Nadu 641007</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="ftr-btm">
+        <span>&copy; <span data-year>2026</span> Robros Industries. All Rights Reserved.</span>
+        <div class="soc">
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  </div>
+
+  <button class="totop" type="button" data-totop aria-label="Back to top">
+    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="20" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+  </button>
+
+  <script src="js/cursor.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/catalog.js"></script>
+  <script src="js/shop.js"></script>
+  <script src="js/coverflow.js"></script>
+  <script src="js/slider.js"></script>
+  <script src="js/navigation.js"></script>
+  <script src="js/main.js"></script>
+
+  <!-- Loading Screen Script -->
+  <script src="js/loader.js"></script>
+</body>
+</html>
